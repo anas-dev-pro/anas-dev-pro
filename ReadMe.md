@@ -83,6 +83,8 @@ Notes on software delivery, leadership, and AI, from real experience:
 
 **Free Excel templates** (no sign-up): [UAT test plan](https://anasabdullah.dev/templates/uat-test-plan) · [Story points calculator](https://anasabdullah.dev/templates/story-points-calculator) · [Change request form](https://anasabdullah.dev/templates/change-request-form) · [RACI matrix](https://anasabdullah.dev/templates/raci-matrix) · [RASCI matrix](https://anasabdullah.dev/templates/rasci-matrix) · [Software estimation](https://anasabdullah.dev/templates/software-estimation) · [Multi-project tracker](https://anasabdullah.dev/templates/multi-project-tracker) · [Weekly status report](https://anasabdullah.dev/templates/weekly-status-report) · [All templates →](https://anasabdullah.dev/templates)
 
+**On GitHub:** [software-delivery-templates](https://github.com/anas-dev-pro/software-delivery-templates): the same templates as copy-paste Markdown tables, free to use under CC BY 4.0.
+
 ## Certifications & recognition
 
 🏆 **Diamond Star of the Year**, VirtueNetz 13th anniversary: first place in the company-wide recognition.
