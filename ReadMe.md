@@ -30,17 +30,17 @@ Today I work as a technical project manager, coordinating around 10 parallel sof
 
 I believe good delivery needs both technical understanding and clear communication. I focus on ownership, accountability, quality, and practical problem-solving.
 
-**Software Engineer** → **Mobile Lead → Production Lead** → **Project Manager**
+**Software Engineer** → **Mobile Lead / Production Lead** → **Project Manager**
 
 ## What I do
 
 | Area | How I help |
 |---|---|
-| **Engineering** | Mobile apps, web frontends, and backend services. I still think like a developer: clean code, clear APIs, and systems that are easy to maintain. |
-| **Delivery** | Turning requirements into plans, plans into tasks, and tasks into releases. Every milestone has a clear owner, a clear outcome, and a visible status. |
-| **Leadership** | Keeping teams aligned and unblocked. I raise risks early, follow up consistently, and explain technical matters in plain business language. |
-| **AI & automation** | Using AI where it solves real problems: assisted development, automated testing, document processing, and workflow automation. |
-| **Cloud & DevOps** | Getting software from a laptop to production: containers, servers, deployments, and CI/CD workflows. |
+| **Software development** | Web, mobile and custom software built for real business needs. |
+| **Project management** | Clear plans, focused execution and reliable delivery. |
+| **Technical leadership** | Guidance, decision-making and team coordination. |
+| **AI & automation** | Reducing repetitive work and improving everyday operations. |
+| **Deployment & infrastructure** | Getting your software online and keeping it running reliably. |
 
 ## How I work
 
@@ -59,6 +59,7 @@ I believe good delivery needs both technical understanding and clear communicati
   <img src="https://skillicons.dev/icons?i=nodejs,python,graphql,postgres,mongodb,redis,docker,nginx,aws,git,githubactions&perline=11" alt="Backend, data and DevOps: Node.js, Python, GraphQL, PostgreSQL, MongoDB, Redis, Docker, NGINX, AWS, Git, CI/CD" />
 </p>
 
+- **Project management:** Jira, ClickUp, Notion, Slack, Microsoft Teams, Discord
 - **Mobile:** Flutter, Dart, Kotlin, Jetpack Compose, React Native, Android, iOS, Firebase
 - **Frontend:** JavaScript, TypeScript, React, Next.js, HTML, CSS
 - **Backend:** Node.js, Python, GraphQL, REST APIs
@@ -69,16 +70,18 @@ I believe good delivery needs both technical understanding and clear communicati
 
 Notes on software delivery, leadership, and AI, from real experience:
 
+- [Dev, SIT, UAT, Staging and Prod Environments Explained](https://anasabdullah.dev/writing/dev-sit-uat-prod-environments)
+- [Story Points to Hours: Conversion Chart + Free Calculator](https://anasabdullah.dev/writing/story-points-to-hours)
+- [Release Notes Template: Free Example for Software Teams](https://anasabdullah.dev/writing/release-notes-template)
+- [Scope Creep vs Change Request: How to Tell Them Apart](https://anasabdullah.dev/writing/scope-creep)
+- [UAT Test Plan: Free Template, Example and Sign-Off](https://anasabdullah.dev/writing/uat-test-plan)
+- [What Is UAT? User Acceptance Testing, Explained](https://anasabdullah.dev/writing/what-is-uat)
 - [Software Development Estimation: My 7 Steps + Free Template](https://anasabdullah.dev/writing/estimating-software-work)
 - [Free RACI Matrix Template for Software Projects](https://anasabdullah.dev/writing/raci-matrix)
-- [Project Kickoff Meeting: Agenda and Checklist](https://anasabdullah.dev/writing/project-kickoff-meeting)
-- [How I Track 10 Projects at Once: My Project Tracking System](https://anasabdullah.dev/writing/how-i-track-multiple-projects)
-- [What Is UAT? User Acceptance Testing, Explained](https://anasabdullah.dev/writing/what-is-uat)
-- [Software Engineer to Project Manager: What Actually Changed](https://anasabdullah.dev/writing/software-engineer-to-project-manager)
 
 [All articles →](https://anasabdullah.dev/writing)
 
-**Free Excel templates:** [Multi-project tracker](https://anasabdullah.dev/templates/multi-project-tracker.xlsx) · [Weekly status report](https://anasabdullah.dev/templates/weekly-status-report.xlsx) · [RACI matrix](https://anasabdullah.dev/templates/raci-matrix.xlsx) · [Software estimation](https://anasabdullah.dev/templates/software-estimation-template.xlsx)
+**Free Excel templates** (no sign-up): [UAT test plan](https://anasabdullah.dev/templates/uat-test-plan) · [Story points calculator](https://anasabdullah.dev/templates/story-points-calculator) · [Change request form](https://anasabdullah.dev/templates/change-request-form) · [RACI matrix](https://anasabdullah.dev/templates/raci-matrix) · [RASCI matrix](https://anasabdullah.dev/templates/rasci-matrix) · [Software estimation](https://anasabdullah.dev/templates/software-estimation) · [Multi-project tracker](https://anasabdullah.dev/templates/multi-project-tracker) · [Weekly status report](https://anasabdullah.dev/templates/weekly-status-report) · [All templates →](https://anasabdullah.dev/templates)
 
 ## Certifications & recognition
 
