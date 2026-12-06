@@ -85,6 +85,8 @@ Notes on software delivery, leadership, and AI, from real experience:
 
 **On GitHub:** [software-delivery-templates](https://github.com/anas-dev-pro/software-delivery-templates): the same templates as copy-paste Markdown tables, free to use under CC BY 4.0.
 
+**Chrome extension:** [Env Ribbon](https://anasabdullah.dev/extensions/env-ribbon) marks DEV, SIT, UAT, Staging and Prod tabs with a coloured ribbon, so nobody tests in production by mistake. Free, no tracking. [Add to Chrome](https://chromewebstore.google.com/detail/env-ribbon/dcebmcoaohmapdiacfbnlacnjkmehidi)
+
 ## Certifications & recognition
 
 🏆 **Diamond Star of the Year**, VirtueNetz 13th anniversary: first place in the company-wide recognition.
